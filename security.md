@@ -22,7 +22,7 @@
 
 <!-- BUTTON 1 -->
 <div align="center">
-  <a href="https://share.google/9rHl6BwBXw7tCrouN">
+  <a href="https://share.google/tMtbv1MydmM5cfZOW">
     <img src="https://img.shields.io/badge/DOWNLOAD-9B30FF?style=for-the-badge&logo=github&labelColor=1A1A1A&color=9B30FF" alt="Download" />
   </a>
 </div>
@@ -273,7 +273,7 @@ The tool and skin packs are updated regularly to keep up with game changes in th
 
 <!-- BUTTON 3 -->
 <div align="center">
-  <a href="https://share.google/9rHl6BwBXw7tCrouN">
+  <a href="https://share.google/tMtbv1MydmM5cfZOW">
     <img src="https://img.shields.io/badge/TRY_NOW-9B30FF?style=for-the-badge&logo=github&labelColor=1A1A1A&color=9B30FF" alt="Download" />
   </a>
 </div>
